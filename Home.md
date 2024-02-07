@@ -1,7 +1,7 @@
 ## CreateLoadingScreen
-Dependencies: domelement id to build in, add loading graphics (possibly a gif)
-* Create domelement for graphics
-* Create domelement for text
+   Dependencies: domelement id to build in, add loading graphics (possibly a gif)
+   Create domelement for graphics
+   Create domelement for text
 
 ## GetCategoryData
    Dependencies: API url
